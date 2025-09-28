@@ -18,6 +18,7 @@ Simplifying analysis using Views
 Database performance optimization with Indexes
 
 🛠️ Tools Required:
+
 Database: MySQL Server
 
 Client: MySQL Workbench (or any other MySQL client)
@@ -51,10 +52,12 @@ Select the task_query.sql file.
 Execute the entire script. This will run all the analytical queries required for the task. The results for each SELECT statement will appear in the "Result Grid" in MySQL Workbench.
 
 🗂️ File Descriptions:
+
 northwind.sql: The schema file. Contains all the CREATE TABLE statements to build the database structure.
 
 northwind-data.sql: The data file. Contains all the INSERT INTO statements to populate the database.
 
 task_query.sql: The analysis file. Contains all the required queries that perform the data analysis and answer specific business questions.
+
 
 Screenshots Folder: This folder contains the output images from each SELECT query executed from the task_query.sql file.
